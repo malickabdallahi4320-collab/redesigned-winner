@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b0b0b;
+    color: #f5f5f5;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* MUSIQUE */
+.music {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    z-index: 100;
+}
+
+/* SECTIONS */
+section {
+    padding: 20px 20px;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #ff4d6d, #000);
+}
+
+.hero h1 {
+    font-size: 3em;
+    color: #ffb3c1;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* TITRES */
+h2 {
+    color: #ff4d6d;
+}
+
+/* DÉCLARATION */
+.declaration p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+/* GALERIE */
+.photos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+figure {
+    max-width: 240px;
+}
+
+.photos img {
+    width: 220px;
+    border-radius: 20px;
+    border: 2px solid #ff4d6d;
+    box-shadow: 0 10px 20px rgba(255,77,109,0.4);
+    transition: transform 0.3s;
+}
+
+.photos img:hover {
+    transform: scale(1.08);
+}
+
+figcaption {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #ffb3c1;
+    font-style: italic;
+}
+
+/* VIDÉO */
+.video-text {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    color: #ffb3c1;
+    font-style: italic;
+}
+
+.video video {
+    width: 80%;
+    max-width: 300px;
+    border-radius: 20px;
+    border: 2px solid #ff4d6d;
+    box-shadow: 0 10px 20px rgba(255,77,109,0.4);
+}
+
+/* POURQUOI JE T’AIME */
+.why ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: auto;
+}
+
+.why li {
+    background: #111;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 4px solid #ff4d6d;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #ff4d6d;
+    color: black;
+    padding: 25px;
+    font-weight: bold;
+}
+
+/* COEURS ANIMÉS */
+.hearts span {
+    position: fixed;
+    bottom: -20px;
+    width: 20px;
+    height: 20px;
+    background: #ff4d6d;
+    transform: rotate(45deg);
+    animation: float 8s linear infinite;
+}
+
+.hearts span::before,
+.hearts span::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #ff4d6d;
+    border-radius: 50%;
+}
+
+.hearts span::before {
+    top: -10px;
+    left: 0;
+}
+
+.hearts span::after {
+    left: -10px;
+    top: 0;
+}
+
+.hearts span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.hearts span:nth-child(2) { left: 20%; animation-delay: 2s; }
+.hearts span:nth-child(3) { left: 30%; animation-delay: 4s; }
+.hearts span:nth-child(4) { left: 40%; animation-delay: 1s; }
+.hearts span:nth-child(5) { left: 50%; animation-delay: 3s; }
+.hearts span:nth-child(6) { left: 60%; animation-delay: 5s; }
+.hearts span:nth-child(7) { left: 70%; animation-delay: 2s; }
+.hearts span:nth-child(8) { left: 80%; animation-delay: 4s; }
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(45deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh) rotate(45deg);
+        opacity: 0;
+    }
+}
